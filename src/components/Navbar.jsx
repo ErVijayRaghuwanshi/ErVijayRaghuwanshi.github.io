@@ -112,7 +112,7 @@ export const Navbar = () => {
             ))}
 
             <div className="pl-2 border-l border-gray-200 dark:border-gray-700/60 ml-2">
-              <ThemeSelector />
+              <ThemeSelector modeOnly={true} />
             </div>
           </div>
 
@@ -153,11 +153,6 @@ export const Navbar = () => {
             </button>
           ))}
 
-          {/* Accent Color Palette in Mobile Drawer */}
-          <div className="pt-3 mt-2 border-t border-gray-200 dark:border-gray-800 flex items-center justify-between px-2">
-            <span className="text-xs font-semibold text-gray-500 dark:text-gray-400">Theme Colors</span>
-            <ThemeSelector />
-          </div>
         </div>
       </div>
     </nav>

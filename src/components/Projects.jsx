@@ -161,13 +161,13 @@ export const Projects = () => {
       categories: ['big-data-backend', 'ai-genai', 'web-apps'],
       status: 'Active',
       statusClass: 'bg-sky-500/10 text-sky-500 border-sky-500/20',
-      description: 'High-performance web SQL workbench for Apache Spark and Apache Doris featuring DeepAgents AI subagents with context quarantine, multi-provider LLM copilot, local file system workspaces, and live markdown preview.',
+      description: 'Multi-engine SQL Studio & declarative BI workbench in the browser supporting Apache Spark (Livy), Apache Doris, and in-browser DuckDB-WASM with AI SQL Copilot and rich visual analytics.',
       features: [
-        'DeepAgents subagent architecture (schema analyst, SQL specialist, cluster operator) saving 75-85% tokens.',
-        'Dual-engine execution switching seamlessly between Apache Spark SQL sessions and Apache Doris MPP data warehouses.',
-        'Multi-provider AI Copilot (Ollama local, Gemini 2.5, GPT-4o) with 1-click action cards, PWA offline support & native file system access.'
+        '38+ built-in BI widgets with drag/resize grid, version control, cross-filtering, and a global Apache ECharts Theme Designer.',
+        'Document Picture-in-Picture (PiP) floating live widgets with Auto-PiP docking, PNG export, and unified multi-sheet Excel (.xlsx) export.',
+        'AI SQL Copilot (BYOK / Ollama / Gemini) with DOMPurify-sanitized rendering across Spark, Doris, and DuckDB-WASM.'
       ],
-      tags: ['React 19', 'Tailwind 4', 'Monaco', 'DeepAgents', 'Apache Doris', 'Spark SQL', 'PWA'],
+      tags: ['React 19', 'DuckDB-WASM', 'ECharts', 'Monaco', 'Apache Doris', 'Spark SQL', 'Tailwind 4'],
       link: 'https://github.com/ErVijayRaghuwanshi/livy-ui',
       icon: 'fas fa-terminal'
     },

@@ -1,99 +1,93 @@
 import React from 'react';
+import { LivyMacBookHero } from './LivyMacBookHero';
 
 export const Hero = () => {
   return (
     <section id="home" className="min-h-screen flex items-center justify-center relative overflow-hidden pt-24 md:pt-20">
-      {/* Soft color blobs behind content */}
-      <div className="absolute inset-0 bg-gradient-to-br from-theme-primary/5 to-indigo-500/5 dark:from-theme-primary/10 dark:to-indigo-900/10 pointer-events-none" />
-      <div className="absolute top-1/4 left-1/4 w-72 h-72 bg-theme-primary/5 rounded-full blur-3xl pointer-events-none" />
-      <div className="absolute bottom-1/4 right-1/4 w-72 h-72 bg-indigo-500/5 rounded-full blur-3xl pointer-events-none" />
-
       <div className="container mx-auto px-4 relative z-10">
-        <div className="flex flex-col md:flex-row items-center justify-between gap-12 md:gap-8">
+        <div className="flex flex-col lg:flex-row items-center justify-between gap-12 lg:gap-10">
           
-          {/* Left Column: Text Content */}
-          <div className="text-center md:text-left md:w-1/2 flex flex-col items-center md:items-start">
-            <div className="relative w-32 h-32 md:w-40 md:h-40 mb-6 group">
-              <div className="absolute inset-0 bg-gradient-to-r from-theme-primary to-indigo-500 rounded-full animate-pulse blur-sm opacity-75" />
-              <div className="absolute inset-1 bg-white dark:bg-gray-800 rounded-full flex items-center justify-center overflow-hidden z-10">
+          {/* Left Column: Clean, Focused Intro */}
+          <div className="text-center lg:text-left lg:w-5/12 flex flex-col items-center lg:items-start">
+            <div className="relative w-24 h-24 md:w-28 md:h-28 mb-6 group">
+              <div className="w-full h-full rounded-full p-0.5 bg-gradient-to-tr from-theme-primary/70 to-indigo-500/40 shadow-lg">
                 <img 
                   src="/assets/profile.jpeg" 
                   alt="Vijay Raghuwanshi" 
-                  className="w-full h-full object-cover rounded-full transition-transform duration-500 group-hover:scale-110"
+                  className="w-full h-full object-cover rounded-full transition-transform duration-500 group-hover:scale-105 bg-white dark:bg-gray-900"
                 />
               </div>
-              <div className="absolute -inset-2 border-2 border-theme-primary/30 rounded-full animate-ping opacity-40 pointer-events-none" />
             </div>
 
-            <h1 data-aos="fade-up" className="text-4xl md:text-6xl font-black mb-3 tracking-tight bg-gradient-to-r from-gray-900 via-gray-700 to-gray-900 dark:from-white dark:via-gray-200 dark:to-white bg-clip-text text-transparent">
+            <h1 data-aos="fade-up" className="text-4xl lg:text-5xl xl:text-6xl font-black mb-3 tracking-tight bg-gradient-to-r from-gray-900 via-gray-700 to-gray-900 dark:from-white dark:via-gray-200 dark:to-white bg-clip-text text-transparent">
               Vijay Raghuwanshi
             </h1>
 
-            <h2 data-aos="fade-up" data-aos-delay="100" className="text-xl md:text-2xl font-semibold text-theme-primary dark:text-theme-primary/90 mb-4">
-              Backend Engineer | Big Data Engineer | AI Application Builder
+            <h2 data-aos="fade-up" data-aos-delay="80" className="text-base md:text-lg font-semibold text-theme-primary dark:text-blue-400 mb-3 tracking-wide">
+              Backend · Big Data · AI Engineer
             </h2>
 
-            <p data-aos="fade-up" data-aos-delay="150" className="text-base md:text-lg text-gray-600 dark:text-gray-300 mb-8 max-w-xl leading-relaxed">
-              4+ years building scalable distributed systems, data-intensive platforms, and AI-powered products with Python, Go, Java, Spark, Kafka, and cloud-native tooling.
+            <p data-aos="fade-up" data-aos-delay="120" className="text-sm md:text-base text-gray-600 dark:text-gray-400 mb-7 max-w-md leading-relaxed">
+              4+ years building scalable distributed systems, data platforms, and AI-powered products.
             </p>
 
-            <div data-aos="fade-up" data-aos-delay="200" className="flex flex-wrap justify-center md:justify-start gap-4">
-              <a 
-                href="https://github.com/ErVijayRaghuwanshi" 
-                target="_blank" 
-                rel="noopener noreferrer"
-                className="btn-primary-custom px-5 py-3 rounded-xl text-white font-medium text-sm flex items-center shadow-lg hover:shadow-theme-primary/20"
+            {/* Primary CTA + Secondary CTA + Compact Icon Links */}
+            <div data-aos="fade-up" data-aos-delay="160" className="flex flex-wrap items-center justify-center lg:justify-start gap-3">
+              <button 
+                onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
+                className="btn-primary-custom px-5 py-2.5 rounded-xl text-white font-semibold text-sm flex items-center gap-2 shadow-lg hover:shadow-theme-primary/25 cursor-pointer"
               >
-                <i className="fab fa-github mr-2 text-base" /> GitHub
-              </a>
-              <a 
-                href="https://www.linkedin.com/in/ervijayraghuwanshi/" 
-                target="_blank" 
-                rel="noopener noreferrer"
-                className="btn-primary-custom px-5 py-3 rounded-xl text-white font-medium text-sm flex items-center shadow-lg hover:shadow-theme-primary/20"
-              >
-                <i className="fab fa-linkedin mr-2 text-base" /> LinkedIn
-              </a>
+                <i className="fas fa-paper-plane text-xs" /> Get in Touch
+              </button>
               <a 
                 href="/assets/Vijay_Raghuwanshi_Resume.pdf" 
                 target="_blank" 
                 rel="noopener noreferrer"
-                className="btn-primary-custom px-5 py-3 rounded-xl text-white font-medium text-sm flex items-center shadow-lg hover:shadow-theme-primary/20"
+                className="px-4 py-2.5 rounded-xl border border-gray-300 dark:border-gray-700 hover:border-theme-primary text-gray-700 dark:text-gray-200 hover:text-theme-primary dark:hover:text-white font-medium text-sm flex items-center gap-2 transition-all bg-white/70 dark:bg-gray-800/60 backdrop-blur-sm"
               >
-                <i className="fas fa-download mr-2 text-sm" /> Resume
+                <i className="fas fa-download text-xs text-theme-primary dark:text-blue-400" /> Resume
               </a>
-              <button 
-                onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
-                className="px-5 py-3 rounded-xl border border-gray-300 dark:border-gray-700 hover:border-theme-primary text-gray-700 dark:text-gray-200 hover:text-theme-primary dark:hover:text-theme-primary font-medium text-sm flex items-center transition-all cursor-pointer bg-white/50 dark:bg-gray-800/50 backdrop-blur-sm"
-              >
-                <i className="fas fa-paper-plane mr-2 text-sm text-theme-primary" /> Get in Touch
-              </button>
+
+              <div className="flex items-center gap-2 pl-1">
+                <a 
+                  href="https://github.com/ErVijayRaghuwanshi" 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  aria-label="GitHub"
+                  title="GitHub"
+                  className="w-10 h-10 rounded-xl border border-gray-300 dark:border-gray-700 hover:border-theme-primary text-gray-700 dark:text-gray-300 hover:text-theme-primary dark:hover:text-white flex items-center justify-center transition-all bg-white/70 dark:bg-gray-800/60 backdrop-blur-sm"
+                >
+                  <i className="fab fa-github text-base" />
+                </a>
+                <a 
+                  href="https://www.linkedin.com/in/ervijayraghuwanshi/" 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  aria-label="LinkedIn"
+                  title="LinkedIn"
+                  className="w-10 h-10 rounded-xl border border-gray-300 dark:border-gray-700 hover:border-theme-primary text-gray-700 dark:text-gray-300 hover:text-theme-primary dark:hover:text-white flex items-center justify-center transition-all bg-white/70 dark:bg-gray-800/60 backdrop-blur-sm"
+                >
+                  <i className="fab fa-linkedin text-base" />
+                </a>
+              </div>
             </div>
           </div>
 
-          {/* Right Column: Visual Box */}
-          <div className="md:w-1/2 flex justify-center">
-            <div className="relative w-64 h-64 md:w-80 md:h-80 flex items-center justify-center">
-              <div className="absolute inset-0 bg-gradient-to-r from-theme-primary to-indigo-500 rounded-full animate-pulse opacity-20 blur-md pointer-events-none" />
-              <div className="absolute inset-4 bg-white/80 dark:bg-gray-800/80 border border-gray-200/50 dark:border-gray-700/50 rounded-full flex items-center justify-center shadow-2xl backdrop-blur-sm">
-                <div className="text-center p-6">
-                  <i className="fas fa-code text-5xl md:text-6xl text-theme-primary mb-3" />
-                  <p className="text-xl font-bold text-gray-900 dark:text-white">4+ Years of Experience</p>
-                  <p className="text-sm text-gray-500 dark:text-gray-400 mt-1">Building Scalable & Fault-tolerant Solutions</p>
-                </div>
-              </div>
-            </div>
+          {/* Right Column: Interactive 3D MacBook Showcase */}
+          <div data-aos="fade-up" data-aos-delay="180" className="w-full lg:w-7/12 flex justify-center">
+            <LivyMacBookHero />
           </div>
 
         </div>
 
         {/* Scroll Indicator */}
-        <div className="mt-12 md:mt-16 text-center animate-bounce">
+        <div className="mt-10 md:mt-14 text-center animate-bounce">
           <button 
             onClick={() => document.getElementById('about')?.scrollIntoView({ behavior: 'smooth' })}
             aria-label="Scroll to About Section"
+            className="cursor-pointer"
           >
-            <i className="fas fa-chevron-down text-xl text-gray-400 hover:text-theme-primary transition-colors" />
+            <i className="fas fa-chevron-down text-lg text-gray-400 hover:text-theme-primary transition-colors" />
           </button>
         </div>
       </div>
